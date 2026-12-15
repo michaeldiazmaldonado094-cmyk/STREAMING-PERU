@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#08080b">
+  <meta name="description" content="Explora planes de streaming en soles. Elige tus plataformas de cine, series, música, deportes y anime y coordina tu pedido por WhatsApp.">
+  <title>Streaming Perú · Planes de streaming</title>
+  <link rel="icon" type="image/webp" href="scripts/assets/streaming-peru.webp">
+  <link rel="apple-touch-icon" href="scripts/assets/streaming-peru.webp">
+  <link rel="preload" href="scripts/assets/bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" as="image" href="scripts/assets/portada.webp">
+  <!-- Abre este archivo en tu PC para editar el catálogo desde Administrar. -->
+  <link rel="stylesheet" href="style.css">
+  <script src="scripts/config.js" defer></script>
+  <script src="scripts/catalogo.js" defer></script>
+  <script src="scripts/stock.js" defer></script>
+  <script src="scripts/iconos.js" defer></script>
+  <script src="scripts/pedido.js" defer></script>
+  <script src="scripts/tienda.js" defer></script>
+  <script src="scripts/capturas.js" defer></script>
+  <script src="scripts/panel.js" defer></script>
+</head>
+<body id="inicio">
+  <a class="skip" href="#catalogo">Saltar al catálogo</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#inicio" aria-label="Streaming Perú, inicio">
+        <img id="brand-logo" width="441" height="428" src="scripts/assets/streaming-peru.webp" alt="Streaming Perú" fetchpriority="high">
+        <span aria-hidden="true">Streaming <b>Perú</b></span>
+      </a>
+      <nav aria-label="Menú principal" id="nav">
+        <a class="current" href="#inicio">Inicio</a>
+        <a href="#catalogo">Catálogo</a>
+        <button data-do="how">Cómo comprar</button>
+        <a href="#preguntas">Preguntas frecuentes</a>
+      </nav>
+      <div class="header-ops">
+        <button class="icon-btn head-fav" data-do="favs" aria-label="Ver favoritos" title="Favoritos"><span data-ico="heart"></span><span class="fav-dot" hidden></span></button>
+        <button class="btn primary head-cart" data-do="cart"><span data-ico="bag"></span><span>Carrito</span><b id="count">0</b></button>
+        <button class="icon-btn menu" data-do="menu" aria-controls="nav" aria-expanded="false" aria-label="Menú"><span data-ico="menu"></span></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="headline">
+      <div class="wrap hero-inner">
+        <h1 id="headline">Todo tu streaming<br><span>en un solo lugar.</span></h1>
+        <p>Disfruta de cine, series, música y deportes con planes en soles.</p>
+        <div class="hero-ops">
+          <a class="btn primary" href="#catalogo"><span data-ico="play"></span>Ver catálogo</a>
+          <a class="btn glass" data-contact href="https://wa.me/51960542336" target="_blank" rel="noopener noreferrer"><span data-ico="wa"></span>WhatsApp</a>
+        </div>
+      </div>
+    </section>
+    <section id="catalogo" class="wrap catalog" aria-labelledby="catalog-title">
+      <div class="catalog-head">
+        <h2 id="catalog-title">Plataformas <span id="total"></span></h2>
+        <div class="tools">
+          <label class="search"><span data-ico="search"></span><input type="search" id="search" placeholder="Buscar plataforma..." aria-label="Buscar plataforma" maxlength="75"></label>
+          <label class="sort"><span data-ico="sort"></span><span id="sortlabel">Destacados</span>
+            <select aria-label="Ordenar plataformas" id="sort">
+              <option value="default">Destacados</option>
+              <option value="low">Menor precio</option>
+              <option value="high">Mayor precio</option>
+              <option value="name">Nombre A-Z</option>
+            </select>
+            <span data-ico="chev"></span>
+          </label>
+        </div>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Categorías"></div>
+      <section class="grid" id="grid" aria-label="Planes del catálogo"></section>
+      <div id="nothing" class="empty" hidden></div>
+      <noscript>Activa JavaScript para consultar las plataformas y comprar.</noscript>
+      <p class="sample" id="sample" hidden>Catálogo de ejemplo · Los precios y planes son editables.</p>
+    </section>
+    <section id="preguntas" class="wrap help" aria-labelledby="q-title">
+      <div><h2 id="q-title">Preguntas frecuentes</h2>
+        <p>¿Necesitas ayuda para elegir un plan?</p>
+        <a class="btn glass" data-contact href="https://wa.me/51960542336" target="_blank" rel="noopener noreferrer"><span data-ico="wa"></span>Hablar por WhatsApp</a>
+      </div>
+      <div class="questions">
+        <details><summary>¿Cómo compro una suscripción?</summary><p>Agrega uno o más planes al carrito, revisa el total y escribe tu número de WhatsApp. Elige el método de pago y sigue las instrucciones para finalizar el pedido.</p></details>
+        <details><summary>¿Qué métodos de pago aceptan?</summary><p id="payment-help">Paga con el QR de Yape o coordina el pago por WhatsApp.</p></details>
+        <details><summary>¿Cómo recibo mi acceso?</summary><p>Una vez confirmado el pago, coordinamos la activación por WhatsApp. Consulta el plazo de entrega antes de pagar. Nunca envíes contraseñas ni códigos de seguridad.</p></details>
+        <details><summary>¿El plan se renueva automáticamente?</summary><p>El precio cubre el periodo que aparece en cada tarjeta. Para renovar tu plan, vuelve a comprarlo o escríbenos por WhatsApp.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <a class="brand" href="#inicio" aria-label="Streaming Perú, volver al inicio">
+        <img width="441" height="428" src="scripts/assets/streaming-peru.webp" alt="Streaming Perú" loading="lazy">
+        <span aria-hidden="true">Streaming <b>Perú</b></span>
+      </a>
+      <span>Tienda independiente · Perú · Precios en soles</span>
+      <div><button data-do="privacy">Privacidad</button><button data-do="admin" hidden><span data-ico="lock"></span>Administrar</button></div>
+    </div>
+  </footer>
+  <template id="yape-template">
+    <div class="qr-frame"><div class="qr-view"><img src="scripts/assets/yape.webp" alt="QR de Yape de Michael Dia"></div></div>
+  </template>
+  <dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+  <div class="toast" role="status" id="toast" hidden></div>
+</body>
+</html>
